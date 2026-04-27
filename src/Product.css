@@ -1,0 +1,9 @@
+.Product{
+    border: 2px solid black;
+    border-radius:  15px;
+    margin-bottom:  5px;
+    /* padding:  0px 10px 0px 10px; */
+    margin-left: 15px;
+    width: 230px;
+    height: 155px;
+}
